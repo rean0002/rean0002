@@ -1,6 +1,6 @@
 ## Hej, jeg hedder Rebecca
 
-Jeg læser datamatiker på Erhvervsakademi København (2. semester) og søger studiejob som udvikler. Jeg har en baggrund i multimediedesign, så jeg holder både af backend og af at gøre tingene pæne og nemme at bruge.
+Jeg læser datamatiker på Erhvervsakademi København (2. semester). Jeg har en baggrund i multimediedesign, så jeg holder både af backend og af at gøre tingene pæne og nemme at bruge.
 
 ### Det arbejder jeg på
 
