@@ -29,7 +29,7 @@ Java 21 · Spring Boot · PostgreSQL · JavaScript · Docker · JUnit
 
 Java · Spring Boot · PostgreSQL · SQL · JavaScript · HTML/CSS · Astro · Docker · Git
 
-Jeg bruger AI-værktøjer som Claude Code i mit arbejde og skriver i hvert projekt, hvordan de er brugt.
+Jeg bruger AI-værktøjer som Claude Code i noget af mit arbejde og skriver i hvert projekt, hvordan de er brugt.
 
 ### Kontakt
 
